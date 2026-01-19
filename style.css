@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #222, #000);
+    color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    touch-action: none; /* জুম বন্ধ রাখার জন্য */
+}
+
+.ui-container {
+    margin-top: 20px;
+    text-align: center;
+    z-index: 100;
+}
+
+.upload-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #ff0000;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.4);
+}
+
+#imageInput { display: none; }
+
+.scene {
+    width: 250px;
+    height: 350px;
+    perspective: 1500px;
+    margin-top: 60px;
+}
+
+.carousel {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.1s linear;
+}
+
+.card {
+    position: absolute;
+    width: 250px;
+    height: 350px;
+    left: 0;
+    top: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    border: 2px solid rgba(255,255,255,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
